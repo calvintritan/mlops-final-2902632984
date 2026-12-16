@@ -8,7 +8,7 @@ from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
 BEST_N_ESTIMATORS = 300
-BEST_MAX_DEPTH = 2
+BEST_MAX_DEPTH = None
 BEST_RANDOM_STATE = 42
 
 FEATURES = ["air_temp_k", "process_temp_k", "rotational_speed_rpm", "torque_nm", "tool_wear_min"]
